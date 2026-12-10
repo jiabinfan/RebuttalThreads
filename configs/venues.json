@@ -1,0 +1,21 @@
+{
+  "ICLR-2021": ["v1", "ICLR.cc/2021/Conference/-/Blind_Submission"],
+  "ICLR-2022": ["v1", "ICLR.cc/2022/Conference/-/Blind_Submission"],
+  "ICLR-2023": ["v1", "ICLR.cc/2023/Conference/-/Blind_Submission"],
+  "ICLR-2024": ["v2", "ICLR.cc/2024/Conference/-/Submission"],
+  "ICLR-2025": ["v2", "ICLR.cc/2025/Conference/-/Submission"],
+  "NeurIPS-2022": ["v1", "NeurIPS.cc/2022/Conference/-/Blind_Submission"],
+  "NeurIPS-2023": ["v2", "NeurIPS.cc/2023/Conference/-/Submission"],
+  "NeurIPS-2024": ["v2", "NeurIPS.cc/2024/Conference/-/Submission"],
+  "COLM-2024": ["v2", "colmweb.org/COLM/2024/Conference/-/Submission"],
+  "COLM-2025": ["v2", "colmweb.org/COLM/2025/Conference/-/Submission"],
+  "CoRL-2021": ["v1", "robot-learning.org/CoRL/2021/Conference/-/Blind_Submission"],
+  "CoRL-2022": ["v1", "robot-learning.org/CoRL/2022/Conference/-/Blind_Submission"],
+  "CoRL-2023": ["v1", "robot-learning.org/CoRL/2023/Conference/-/Blind_Submission"],
+  "CoRL-2024": ["v2", "robot-learning.org/CoRL/2024/Conference/-/Submission"],
+  "MIDL-2024": ["v2", "MIDL.io/2024/Conference/-/Submission"],
+  "MIDL-2025": ["v2", "MIDL.io/2025/Conference/-/Submission"],
+  "AKBC-2019": ["v1", "AKBC.ws/2019/Conference/-/Blind_Submission"],
+  "AKBC-2020": ["v1", "AKBC.ws/2020/Conference/-/Blind_Submission"],
+  "AKBC-2021": ["v1", "AKBC.ws/2021/Conference/-/Blind_Submission"]
+}
